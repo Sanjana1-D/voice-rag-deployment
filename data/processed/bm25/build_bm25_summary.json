@@ -1,0 +1,30 @@
+[
+  {
+    "language": "hi",
+    "corpus_size": 2921,
+    "mean_doc_length_tokens": 13.2,
+    "vocabulary_size": 73,
+    "out_file": "data/processed/bm25/hi.pkl"
+  },
+  {
+    "language": "kn",
+    "corpus_size": 2857,
+    "mean_doc_length_tokens": 13.1,
+    "vocabulary_size": 73,
+    "out_file": "data/processed/bm25/kn.pkl"
+  },
+  {
+    "language": "ml",
+    "corpus_size": 3093,
+    "mean_doc_length_tokens": 12.8,
+    "vocabulary_size": 73,
+    "out_file": "data/processed/bm25/ml.pkl"
+  },
+  {
+    "language": "ta",
+    "corpus_size": 2893,
+    "mean_doc_length_tokens": 13.5,
+    "vocabulary_size": 73,
+    "out_file": "data/processed/bm25/ta.pkl"
+  }
+]

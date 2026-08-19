@@ -1,0 +1,207 @@
+{
+  "run_started_at": "2026-08-17T02:02:14.871850+00:00",
+  "run_finished_at": "2026-08-17T02:03:08.667065+00:00",
+  "is_synthetic_dev_sample": true,
+  "query_set_summary": {
+    "total_queries": 336,
+    "distinct_question_templates": 10,
+    "languages": [
+      "hi",
+      "kn",
+      "ml",
+      "ta"
+    ],
+    "category_counts": {
+      "exact_term": 33,
+      "easy": 267,
+      "difficult": 20,
+      "unsupported_adversarial": 16
+    },
+    "is_synthetic_dev_sample": true
+  },
+  "k": 5,
+  "num_queries_run": 336,
+  "latency_percentiles_ms": {
+    "query_processing_ms": {
+      "p50_ms": 0.015,
+      "p70_ms": 0.017,
+      "p100_ms": 0.056,
+      "min_ms": 0.009,
+      "mean_ms": 0.016,
+      "count": 336
+    },
+    "embedding_ms": {
+      "p50_ms": 0.117,
+      "p70_ms": 0.126,
+      "p100_ms": 0.182,
+      "min_ms": 0.092,
+      "mean_ms": 0.122,
+      "count": 328
+    },
+    "dense_retrieval_ms": {
+      "p50_ms": 77.057,
+      "p70_ms": 78.583,
+      "p100_ms": 142.609,
+      "min_ms": 72.932,
+      "mean_ms": 78.678,
+      "count": 328
+    },
+    "bm25_ms": {
+      "p50_ms": 2.818,
+      "p70_ms": 3.102,
+      "p100_ms": 5.781,
+      "min_ms": 1.001,
+      "mean_ms": 2.901,
+      "count": 328
+    },
+    "fusion_ms": {
+      "p50_ms": 0.091,
+      "p70_ms": 0.101,
+      "p100_ms": 0.208,
+      "min_ms": 0.048,
+      "mean_ms": 0.095,
+      "count": 328
+    },
+    "rerank_ms": {
+      "p50_ms": 0.511,
+      "p70_ms": 0.57,
+      "p100_ms": 2.074,
+      "min_ms": 0.339,
+      "mean_ms": 0.524,
+      "count": 328
+    },
+    "generation_ms": {
+      "p50_ms": 0.175,
+      "p70_ms": 0.191,
+      "p100_ms": 0.477,
+      "min_ms": 0.126,
+      "mean_ms": 0.193,
+      "count": 309
+    },
+    "grounding_ms": {
+      "p50_ms": 0.028,
+      "p70_ms": 0.039,
+      "p100_ms": 0.103,
+      "min_ms": 0.017,
+      "mean_ms": 0.034,
+      "count": 309
+    },
+    "total_rag_ms": {
+      "p50_ms": 81.414,
+      "p70_ms": 82.901,
+      "p100_ms": 146.945,
+      "min_ms": 0.173,
+      "mean_ms": 80.975,
+      "count": 336
+    }
+  },
+  "retrieval_metrics_dense_at_k": {
+    "k": 5,
+    "num_scored_queries": 320,
+    "mean_recall_at_k": 0.0594,
+    "mean_mrr_at_k": 0.0476,
+    "mean_precision_at_k": 0.0462
+  },
+  "generation_metrics": {
+    "num_queries": 336,
+    "grounded_answer_rate": 0.9196,
+    "refusal_accuracy_supported": 0.9406,
+    "refusal_accuracy_unsupported": 0.5,
+    "structured_output_validity_rate": 1.0,
+    "end_to_end_success_rate": 0.9196
+  },
+  "retrieval_ablations": [
+    {
+      "name": "dense_only",
+      "description": "Baseline semantic retrieval",
+      "metrics": {
+        "k": 5,
+        "num_scored_queries": 320,
+        "mean_recall_at_k": 0.0563,
+        "mean_mrr_at_k": 0.047,
+        "mean_precision_at_k": 0.0456
+      }
+    },
+    {
+      "name": "bm25_only",
+      "description": "Lexical baseline",
+      "metrics": {
+        "k": 5,
+        "num_scored_queries": 320,
+        "mean_recall_at_k": 0.0969,
+        "mean_mrr_at_k": 0.0827,
+        "mean_precision_at_k": 0.0725
+      }
+    },
+    {
+      "name": "dense_plus_bm25",
+      "description": "Hybrid (RRF-fused) benefit over either alone",
+      "metrics": {
+        "k": 5,
+        "num_scored_queries": 320,
+        "mean_recall_at_k": 0.1031,
+        "mean_mrr_at_k": 0.0725,
+        "mean_precision_at_k": 0.0575
+      }
+    },
+    {
+      "name": "hybrid_plus_reranker",
+      "description": "Reranking benefit on top of hybrid fusion",
+      "metrics": {
+        "k": 5,
+        "num_scored_queries": 320,
+        "mean_recall_at_k": 0.0813,
+        "mean_mrr_at_k": 0.0438,
+        "mean_precision_at_k": 0.0381
+      }
+    },
+    {
+      "name": "single_strategy_metadata_aware",
+      "description": "Baseline chunking: METADATA_AWARE only, dense retrieval (see module docstring for why this strategy and why dense-only)",
+      "metrics": {
+        "k": 5,
+        "num_scored_queries": 320,
+        "mean_recall_at_k": 0.0844,
+        "mean_mrr_at_k": 0.0591,
+        "mean_precision_at_k": 0.0169
+      }
+    },
+    {
+      "name": "multi_strategy_dense",
+      "description": "Chunking improvement: all four strategies mixed, dense retrieval",
+      "metrics": {
+        "k": 5,
+        "num_scored_queries": 320,
+        "mean_recall_at_k": 0.0563,
+        "mean_mrr_at_k": 0.047,
+        "mean_precision_at_k": 0.0456
+      }
+    }
+  ],
+  "guardrail_ablations": [
+    {
+      "name": "guardrails_off",
+      "description": "Retrieval + generation only, Phase 8 checks entirely bypassed",
+      "metrics": {
+        "num_queries": 336,
+        "grounded_answer_rate": 0.9435,
+        "refusal_accuracy_supported": 0.9406,
+        "refusal_accuracy_unsupported": 0.0,
+        "structured_output_validity_rate": 1.0,
+        "end_to_end_success_rate": 0.8958
+      }
+    },
+    {
+      "name": "guardrails_on",
+      "description": "Full orchestrator path (Phase 9), all Phase 8 guardrails active",
+      "metrics": {
+        "num_queries": 336,
+        "grounded_answer_rate": 0.9196,
+        "refusal_accuracy_supported": 0.9406,
+        "refusal_accuracy_unsupported": 0.5,
+        "structured_output_validity_rate": 1.0,
+        "end_to_end_success_rate": 0.9196
+      }
+    }
+  ]
+}

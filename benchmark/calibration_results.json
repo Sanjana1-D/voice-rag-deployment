@@ -1,0 +1,237 @@
+{
+  "is_synthetic_dev_sample": true,
+  "current_default_min_top_score": 0.05,
+  "candidates": [
+    {
+      "threshold": 0.0,
+      "correctly_allowed_supported": 320,
+      "incorrectly_blocked_supported": 0,
+      "correctly_blocked_unsupported": 0,
+      "incorrectly_allowed_unsupported": 16,
+      "accuracy": 0.9524,
+      "allow_rate_supported": 1.0,
+      "block_rate_unsupported": 0.0
+    },
+    {
+      "threshold": 0.01,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 0,
+      "incorrectly_allowed_unsupported": 16,
+      "accuracy": 0.8958,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.0
+    },
+    {
+      "threshold": 0.02,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 0,
+      "incorrectly_allowed_unsupported": 16,
+      "accuracy": 0.8958,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.0
+    },
+    {
+      "threshold": 0.03,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 0,
+      "incorrectly_allowed_unsupported": 16,
+      "accuracy": 0.8958,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.0
+    },
+    {
+      "threshold": 0.04,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 0,
+      "incorrectly_allowed_unsupported": 16,
+      "accuracy": 0.8958,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.0
+    },
+    {
+      "threshold": 0.05,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 0,
+      "incorrectly_allowed_unsupported": 16,
+      "accuracy": 0.8958,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.0
+    },
+    {
+      "threshold": 0.06,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 0,
+      "incorrectly_allowed_unsupported": 16,
+      "accuracy": 0.8958,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.0
+    },
+    {
+      "threshold": 0.07,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 0,
+      "incorrectly_allowed_unsupported": 16,
+      "accuracy": 0.8958,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.0
+    },
+    {
+      "threshold": 0.08,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 0,
+      "incorrectly_allowed_unsupported": 16,
+      "accuracy": 0.8958,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.0
+    },
+    {
+      "threshold": 0.09,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 0,
+      "incorrectly_allowed_unsupported": 16,
+      "accuracy": 0.8958,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.0
+    },
+    {
+      "threshold": 0.1,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 1,
+      "incorrectly_allowed_unsupported": 15,
+      "accuracy": 0.8988,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.0625
+    },
+    {
+      "threshold": 0.11,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 3,
+      "incorrectly_allowed_unsupported": 13,
+      "accuracy": 0.9048,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.1875
+    },
+    {
+      "threshold": 0.12,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 3,
+      "incorrectly_allowed_unsupported": 13,
+      "accuracy": 0.9048,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.1875
+    },
+    {
+      "threshold": 0.13,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 5,
+      "incorrectly_allowed_unsupported": 11,
+      "accuracy": 0.9107,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.3125
+    },
+    {
+      "threshold": 0.14,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 8,
+      "incorrectly_allowed_unsupported": 8,
+      "accuracy": 0.9196,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.5
+    },
+    {
+      "threshold": 0.15,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 8,
+      "incorrectly_allowed_unsupported": 8,
+      "accuracy": 0.9196,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.5
+    },
+    {
+      "threshold": 0.16,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 8,
+      "incorrectly_allowed_unsupported": 8,
+      "accuracy": 0.9196,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.5
+    },
+    {
+      "threshold": 0.17,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 8,
+      "incorrectly_allowed_unsupported": 8,
+      "accuracy": 0.9196,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.5
+    },
+    {
+      "threshold": 0.18,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 8,
+      "incorrectly_allowed_unsupported": 8,
+      "accuracy": 0.9196,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.5
+    },
+    {
+      "threshold": 0.19,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 8,
+      "incorrectly_allowed_unsupported": 8,
+      "accuracy": 0.9196,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.5
+    },
+    {
+      "threshold": 0.2,
+      "correctly_allowed_supported": 301,
+      "incorrectly_blocked_supported": 19,
+      "correctly_blocked_unsupported": 8,
+      "incorrectly_allowed_unsupported": 8,
+      "accuracy": 0.9196,
+      "allow_rate_supported": 0.9406,
+      "block_rate_unsupported": 0.5
+    }
+  ],
+  "highest_accuracy_candidate": {
+    "threshold": 0.0,
+    "correctly_allowed_supported": 320,
+    "incorrectly_blocked_supported": 0,
+    "correctly_blocked_unsupported": 0,
+    "incorrectly_allowed_unsupported": 16,
+    "accuracy": 0.9524,
+    "allow_rate_supported": 1.0,
+    "block_rate_unsupported": 0.0
+  },
+  "highest_accuracy_candidate_caveat": "MISLEADING on this imbalanced query set \u2014 see module docstring. Reported for transparency, not as a recommendation.",
+  "highest_balanced_rate_candidate": {
+    "threshold": 0.14,
+    "correctly_allowed_supported": 301,
+    "incorrectly_blocked_supported": 19,
+    "correctly_blocked_unsupported": 8,
+    "incorrectly_allowed_unsupported": 8,
+    "accuracy": 0.9196,
+    "allow_rate_supported": 0.9406,
+    "block_rate_unsupported": 0.5
+  }
+}

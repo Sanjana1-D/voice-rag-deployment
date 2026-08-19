@@ -1,0 +1,30 @@
+{
+  "generated_at_utc": "2026-08-17T09:35:26.942150+00:00",
+  "sample_size": 2,
+  "results": [
+    {
+      "query_text": "Who wrote the Indian constitution?",
+      "language": "hi",
+      "label": "exact_term",
+      "status": "success",
+      "total_rag_ms": 112.273,
+      "error_message": null
+    },
+    {
+      "query_text": "What is the capital of India?",
+      "language": "hi",
+      "label": "easy",
+      "status": "success",
+      "total_rag_ms": 112.05,
+      "error_message": null
+    }
+  ],
+  "percentiles": {
+    "p50_ms": 112.05,
+    "p70_ms": 112.273,
+    "p100_ms": 112.273,
+    "min_ms": 112.05,
+    "mean_ms": 112.161,
+    "count": 2
+  }
+}

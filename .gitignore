@@ -1,0 +1,61 @@
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+apps/web/.env*.local
+
+# Data (large / generated — never commit real dataset dumps)
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+# Phase 14 (Railway deployment): chunks + BM25 indexes are the two
+# artifacts the deployed backend actually needs at runtime (see
+# backend/api/dependencies.py's _discover_bm25_languages/CHUNKS_DIR) and
+# there is no host bind-mount in production the way docker-compose has
+# locally, so they're committed and baked into the image via
+# backend/Dockerfile's COPY. Dense embeddings are deliberately NOT
+# unignored here -- those live in Qdrant Cloud instead (populated once by
+# `scripts/build_index.py --qdrant-url ... --qdrant-api-key ...`), so
+# shipping data/processed/embeddings/ in the image or in git would only
+# bloat both for no runtime benefit. qdrant_local/ stays fully ignored
+# for the same reason: Qdrant Cloud replaces it, this sandbox's local
+# embedded-mode collection is dev-only and shouldn't be committed.
+#
+# IMPORTANT: as of this commit these are still the SYNTHETIC dev sample
+# (scripts/make_dev_sample.py), not real MSMARCO-XI -- see PROGRESS.md's
+# standing action item. Re-run build_chunks.py/build_bm25_index.py with
+# real data and re-commit before final submission; nothing here enforces
+# that automatically.
+!data/processed/chunks/
+!data/processed/chunks/**
+!data/processed/bm25/
+!data/processed/bm25/**
+
+data/manifests/*.json
+
+# Qdrant local storage
+qdrant_storage/
+data/processed/qdrant_local/
+
+# Benchmark outputs (generated, not fabricated by hand)
+benchmark/results.json
+
+# OS / editor
+.DS_Store
+.vscode/
+*.log

@@ -1,0 +1,17 @@
+.git/
+.gitignore
+data/raw/
+data/processed/embeddings/
+data/processed/qdrant_local/
+node_modules/
+.next/
+apps/web/node_modules/
+apps/web/.next/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+.venv/
+venv/
+docs/
+tests/
+*.md
