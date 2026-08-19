@@ -21,8 +21,8 @@ services:
         value: voice_rag_chunks
       - key: EMBEDDING_PROVIDER
         value: hashing_dev
-      - key: LLM_PROVIDER
-        sync: false
+      - key: GENERATOR_PROVIDER
+        value: extractive_dev
       - key: LLM_API_KEY
         sync: false
       - key: LLM_MODEL
